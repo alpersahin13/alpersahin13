@@ -32,7 +32,7 @@ I'm a 3rd year Statistics & Computer Engineering student at Yıldız Technical U
 Yıldız Teknik Üniversitesi'nde İstatistik ve Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. İstatistikle kodun buluştuğu noktada çalışmayı seviyorum. Ham veriyi anlamlı bilgiye dönüştürmek ve gerçekten bir şey açıklayan modeller kurmak hoşuma gidiyor. Özellikle veri bilimi ve makine öğrenmesiyle ilgileniyorum.
 
 ## 🔭 Şu Anda
-- Üzerinde çalıştığım: Python ile makine öğrenmesi projeleri
+- Üzerinde çalıştığım Python ile makine öğrenmesi projeleri
 - Öğrendiğim: C/C++ programlama becerilerimi geliştiriyorum.
 
 ## 🛠️ Diller ve Araçlar
