@@ -3,7 +3,7 @@
 I'm a 3rd year Statistics & Computer Engineering student at Yıldız Technical University. I enjoy working where statistics meets code turning raw data into insights and building models that actually explain something. I'm especially interested in data science and machine learning.
 
 ## 🔭 Currently
-- Working on: Machine Learning projects with Python
+- Working on Machine Learning projects with Python
 - Learning: Improving my C/C++ programming skills
 
 ## 🛠️ Languages & Tools
